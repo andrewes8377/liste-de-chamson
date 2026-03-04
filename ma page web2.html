@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demandes Spéciales</title>
+
+    <style>
+        body {
+            background-color: #0d0d0d;
+            color: #e6e6e6;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #ffffff;
+            text-align: center;
+        }
+
+        #searchBox {
+            width: 100%;
+            max-width: 400px;
+            display: block;
+            margin: 20px auto;
+            padding: 10px;
+            background: #1a1a1a;
+            border: 1px solid #333;
+            color: white;
+            font-size: 18px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        li {
+            margin: 12px 0;
+        }
+
+        a {
+            color: #4da6ff;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+
+    <script>
+        function searchSongs() {
+            let input = document.getElementById("searchBox").value.toLowerCase();
+            let items = document.querySelectorAll("ul li");
+
+            items.forEach(li => {
+                let text = li.textContent.toLowerCase();
+                li.style.display = text.includes(input) ? "" : "none";
+            });
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Demandes Spéciales – Choisissez une chanson</h1>
+<ul>
+             <h1>Ecris ton nom s.v.p.</h1>
+
+    <input type="text" id="searchBox" onkeyup="searchSongs()" placeholder="Rechercher une chanson...">
+
+    <ul>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:a Toi ( Joe Dassin )">🎵 a Toi ( Joe Dassin )</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Accroche une larme (Adamo Salvatore)">🎵 Accroche une larme (Adamo Salvatore)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Aide-moi a passer la nuit ( Nicole Dumont )">🎵 Aide-moi a passer la nuit ( Nicole Dumont )</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Aimer souffrir( Dani Daraiche )">🎵 Aimer souffrir( Dani Daraiche )</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Aline (Remix) Christophe">🎵 Aline (Remix) Christophe (T-D)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Amour (Hert Leblanc)">🎵 Amour (Hert Leblanc)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Apres toi (Vicky Léandros)">🎵 Apres toi (Vicky Léandros)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Assis a la table (Georges Hamel)">🎵 Assis a la table (Georges Hamel)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:As-tu déjà pleuré (Céline & Guylaine Royer)">🎵 As-tu déjà pleuré (Céline & Guylaine Royer)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Au bout du monde avec toi (Claude Valade)">🎵 Au bout du monde avec toi (Claude Valade)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Au Champs Élysées ( Joe Dassin )">🎵 Au Champs Élysées ( Joe Dassin )</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Au revoir (Alain Morisod & Sweet People)">🎵 Au revoir (Alain Morisod & Sweet People)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Avec Toi ( Jean Rock Cummings )">🎵 Avec Toi ( Jean Rock Cummings )</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Beach Party ( Irvin Blais )">🎵 Beach Party ( Irvin Blais )</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Ca pas d'sens (Yan David)">🎵 Ca pas d'sens (Yan David)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Ca va pas changer le monde (Joe Dassin)">🎵 Ca va pas changer le monde (Joe Dassin)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:CALIFORNIA BLUE (SWEET PEOPLE)">🎵 CALIFORNIA BLUE (SWEET PEOPLE)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Caroline (Pierre Lalonde)">🎵 Caroline (Pierre Lalonde)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Ce n'est qu'un reve (Sweet People)">🎵 Ce n'est qu'un reve (Sweet People)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Ce soir fais-moi danser ( Albert Babin )">🎵 Ce soir fais-moi danser ( Albert Babin )</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Ces enfants là (Mario Benjamin)">🎵 Ces enfants là (Mario Benjamin)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Cest La Saison (Patrick Normand)">🎵 Cest La Saison (Patrick Normand)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Cest ma vie (Adamo)">🎵 Cest ma vie (Adamo)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Chialeuse heureuse ( Irvin Blais )">🎵 Chialeuse heureuse ( Irvin Blais )</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Coeur de camionneur ( Irvin Blais )">🎵 Coeur de camionneur ( Irvin Blais )</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Comme d'habitude (Claude François)">🎵 Comme d'habitude (Claude François)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Crois En L'amour (Jean-Rock Cummings)">🎵 Crois En L'amour (Jean-Rock Cummings)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Dans mon shack (Albert Babin)">🎵 Dans mon shack (Albert Babin)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:De la neige sur la bible de mon pere (Julie Daraiche)">🎵 De la neige sur la bible de mon pere (Julie Daraiche)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Du plaisir (Don Juan)">🎵 Du plaisir (Don Juan)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Elle était si jolie (Alain Barriere)">🎵 Elle était si jolie (Alain Barriere)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Elle s'en va (cha-cha) (Patrick Norman)">🎵 Elle s'en va (cha-cha) (Patrick Norman)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Emmene-moi sur ton bateau ( Dan et Lou )">🎵 Emmene-moi sur ton bateau ( Dan et Lou )</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Et pourtant (Charles Aznavour)">🎵 Et pourtant (Charles Aznavour)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Et si tu n'existais pas (Joe Dassin)">🎵 Et si tu n'existais pas (Joe Dassin)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Fermer les honky honk (Cassonade)">🎵 Fermer les honky honk (Cassonade)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Fleur sauvage ( Irvin Blais )">🎵 Fleur sauvage ( Irvin Blais )</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Flip flop and fly (Paolo Noel)">🎵 Flip flop and fly (Paolo Noel)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Gentleman Cambrioleur (Jacques Dutronc)">🎵 Gentleman Cambrioleur (Jacques Dutronc)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Guitare Cadilac- (Jean-Rock Cumming) (Bros-Lauzon)">🎵 Guitare Cadilac- (Jean-Rock Cumming) (Bros-Lauzon)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:Hommage aux pecheurs (Julie Daraiche)">🎵 Hommage aux pecheurs (Julie Daraiche)</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+        <li><a href="mailto:andreweschansons@gmail.com?subject=Demande%20Spéciale&body=Je%20choisis%20:%20Song%205">🎵 Song 5</a></li>
+
+
+
+
+
+
+    </ul>
+
+</body>
+</html>
+
